@@ -5,7 +5,7 @@ A full-stack MERN web application that analyzes PDF resumes against specific job
 
 ## Features
 - **PDF Ingestion & Text Parsing:** In-memory PDF processing using `Multer` and `pdf-parse`.
-- **AI Analysis with Google Gemini:** Structured JSON-based evaluation enforcing ATS score, match percentage, and gap analysis using `gemini-2.5-flash`.
+- **AI Analysis with Google Gemini:** Structured JSON-based evaluation enforcing ATS score, match percentage, and gap analysis using `gemini-3.6-flash`.
 - **JWT Authentication:** Secure user signup and login with hashed passwords via `bcryptjs` and token validation via `jsonwebtoken`.
 - **Evaluation History:** Saves each analysis to `MongoDB`, viewable anytime via a slide-out History Drawer.
 - **Interactive UI:** Dark-mode React dashboard with real-time feedback, visual scorecards, and keyword badges.
