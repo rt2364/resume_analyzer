@@ -1,4 +1,3 @@
-//since we set "Type": "module" in package.json, we can use ES6 module syntax that uses "import" instead of "require" 
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
