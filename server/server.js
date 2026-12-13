@@ -29,7 +29,7 @@ mongoose
     .then(() => console.log(' Connected to MongoDB'))
     .catch((err) => console.error(' MongoDB connection failed:', err.message));
 
-const upload = multer({ storage: multer.memoryStorage() }); // Store uploaded files in memory
+const upload = multer({ storage: multer.memoryStorage(),limits: { fileSize: 5 * 1024 * 1024 } }); // Store uploaded files in memory
 
 const ai = new GoogleGenAI({
     apiKey: process.env.GEMINI_API_KEY,
